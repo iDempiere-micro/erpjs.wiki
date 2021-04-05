@@ -1,0 +1,1 @@
+This page let you know what is the current development status of MaeERP.
