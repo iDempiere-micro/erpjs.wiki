@@ -4,4 +4,4 @@ MaeERP is still heavy in development. It is currently used to generated invoices
 
 Version 1.0 will include all the list management capabilities and is expected to be fully released in May 2021.
 
-Feel free to contribute.
+Feel free to [contribute](https://github.com/iDempiere-micro/erpjs/wiki/How-to-contribute).
