@@ -5,3 +5,5 @@ This is the wiki for the MaeERP, the headless serverless ERP, and CRM for the cl
 It contains all the documentation for you to install, use and contribute.
 
 Also please make sure you understand the [motivation](https://github.com/iDempiere-micro/erpjs/wiki/Motivation) and the [current status](https://github.com/iDempiere-micro/erpjs/wiki/Status).
+
+Want to help? Great! Please read [how to contribute](https://github.com/iDempiere-micro/erpjs/wiki/How-to-contribute).
