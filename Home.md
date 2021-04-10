@@ -8,4 +8,4 @@ Also please make sure you understand the [motivation](https://github.com/iDempie
 
 Want to help? Great! Please read [how to contribute](https://github.com/iDempiere-micro/erpjs/wiki/How-to-contribute).
 
-[I just want to test by myself, give me the Quick Setup Guide!](https://github.com/iDempiere-micro/erpjs/wiki/Quick-setup)
+**[I just want to test by myself, give me the Quick Setup Guide!](https://github.com/iDempiere-micro/erpjs/wiki/Quick-setup)**
