@@ -1,6 +1,6 @@
-This is a page about how to contribute to MaeERP.
+This is a page about how to contribute to EolERP.
 
-First of all, let me thank you for your interest in contributing to MaeERP! Only together as a team, we can accomplish bigger tasks and build something great and beautiful.
+First of all, let me thank you for your interest in contributing to EolERP! Only together as a team, we can accomplish bigger tasks and build something great and beautiful.
 
 There are several areas where you can contribute:
 
